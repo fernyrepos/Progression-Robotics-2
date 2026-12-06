@@ -261,7 +261,7 @@
 		<label>Advanced mech repair station</label>
 		<description>Build a powered station that repairs large mechanoids. The mechanoid enters the station to undergo repairs.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -279,7 +279,7 @@
 		<label>Aegis</label>
 		<description>Build a mighty defensive mechanoid that sacrifices offensive capability for mastery of protection through its dual shields.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -296,7 +296,7 @@
 		<label>Celerus</label>
 		<description>Build a swift archotech commander mechanoid that can blink across short distances and create smokescreens that hide it from enemy perception.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -313,7 +313,7 @@
 		<label>Dominus</label>
 		<description>Build an archotech commander mechanoid that empowers nearby allies and challenges perceived threats in psychic duels.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -330,7 +330,7 @@
 		<label>Dominion psy-spear</label>
 		<description>Manufacture a dominion psy-spear, a psionic weapon derived from Dominus control matrices.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -347,7 +347,7 @@
 		<label>Dynamo</label>
 		<description>Build a mechanoid powered by an oversized internal reactor. It can anchor itself to a power grid and act as a mobile shield generator.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -364,7 +364,7 @@
 		<label>Gazer</label>
 		<description>Build a heavy ocular-beam mechanoid that locks itself in place to fire a devastating sun ray and can discharge shockwaves at close range.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -381,7 +381,7 @@
 		<label>Ingestor</label>
 		<description>Build a battlefield scavenger mechanoid that finishes off survivors and refines organic material, including corpses, into chemfuel within its chassis.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -398,7 +398,7 @@
 		<label>Javelin</label>
 		<description>Build a mobile missile-launcher mechanoid with switchable warheads, including armor-piercing, incendiary, high-explosive, and EMP rockets.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -415,7 +415,7 @@
 		<label>Mantis</label>
 		<description>Build a blade-armed assault mechanoid that lunges into close combat and executes brutal slashing attacks.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -432,7 +432,7 @@
 		<label>Maul</label>
 		<description>Build a heavily armored mechanoid designed to crush infantry, light vehicles, and outer defenses while overclocking its weapon under fire.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -449,7 +449,7 @@
 		<label>Ravager</label>
 		<description>Build a heavy artillery mechanoid that can overcharge its weapon to launch devastating starfall barrages.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -466,7 +466,7 @@
 		<label>Terminus</label>
 		<description>Build an archotech commander mechanoid that cleaves through groups, overdrives its combat systems, and drags distant enemies into reach with a grappling hook.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -483,7 +483,7 @@
 		<label>Severing blade</label>
 		<description>Manufacture a heavy combat blade integrated with Terminus-derived control matrices, allowing the wielder to channel sweeping psychic strikes.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -500,7 +500,7 @@
 		<label>Solus</label>
 		<description>Manufacture a reinforced gamma-ray emitter that produces a dense, destructive energy ball which discharges into nearby targets and ignites its surroundings.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -517,7 +517,7 @@
 		<label>Siren</label>
 		<description>Build a psychic mechanoid that lures colonists toward itself. When controlled by a mechanitor, it can provide a mood and recreation boost to nearby allies.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -534,7 +534,7 @@
 		<label>Skipblade</label>
 		<description>Manufacture a skipblade, a compact psyflux weapon derived from Celerus displacement technology.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -551,7 +551,7 @@
 		<label>Mechmancer suit</label>
 		<description>Manufacture a mechmancer suit and matching helmet, power-assisted mechanitor armor that greatly expands bandwidth while providing serious protection.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -568,7 +568,7 @@
 		<label>Mechmancer pack</label>
 		<description>Manufacture a mechmancer pack, an advanced bandwidth-expansion utility pack that can deploy independent satellite mechanoids.</description>
 		<baseCost>4000</baseCost>
-		<techLevel>Spacer</techLevel>
+		<techLevel>Ultra</techLevel>
 		<researchViewX>4.50</researchViewX>
 		<researchViewY>1.00</researchViewY>
 		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>

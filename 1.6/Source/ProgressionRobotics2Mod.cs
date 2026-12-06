@@ -7,7 +7,7 @@ namespace ProgressionRobotics2
     {
         public ProgressionRobotics2Mod(ModContentPack pack) : base(pack)
         {
-            new Harmony("ProgressionRobotics2Mod").PatchAll();
+            new Harmony("ProgressionRobotics2Mod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
 }
